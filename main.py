@@ -22,6 +22,7 @@ ENTRY = (
     "dark to protect her."
 )
 
+# Gate cap from the kit rules: entry.txt is UTF-8, 1..160 characters.
 MAX_CHARS = 160
 
 
